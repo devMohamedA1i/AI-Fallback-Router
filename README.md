@@ -4,6 +4,8 @@ An OpenAI-compatible proxy that spreads requests across a priority list of LLM
 providers and fails over automatically when a tier is rate-limited, unhealthy, or
 unreachable. Point any OpenAI SDK at it and keep a single base URL.
 
+Built in Python for local AI, LLM, and RAG engineering workflows—designed to run offline with deterministic tests and zero paid API dependencies.
+
 ## The problem
 
 Free inference tiers and self-hosted model servers fail in different ways: a 429
