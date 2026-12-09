@@ -1,0 +1,42 @@
+[
+  {
+    "name": "groq",
+    "base_url": "https://api.groq.com/openai/v1",
+    "api_key_env": "GROQ_API_KEY",
+    "priority": 10,
+    "max_attempts": 2,
+    "cooldown_seconds": 30,
+    "models": {
+      "fast": "llama-3.1-8b-instant",
+      "smart": "llama-3.3-70b-versatile"
+    }
+  },
+  {
+    "name": "openrouter",
+    "base_url": "https://openrouter.ai/api/v1",
+    "api_key_env": "OPENROUTER_API_KEY",
+    "priority": 20,
+    "max_attempts": 2,
+    "cooldown_seconds": 30,
+    "models": {
+      "fast": "meta-llama/llama-3.1-8b-instruct:free",
+      "smart": "meta-llama/llama-3.3-70b-instruct:free"
+    },
+    "extra_headers": {
+      "HTTP-Referer": "http://localhost:8080",
+      "X-Title": "fallback-router"
+    }
+  },
+  {
+    "name": "ollama",
+    "base_url": "http://localhost:11434/v1",
+    "api_key": "ollama",
+    "priority": 30,
+    "timeout": 300,
+    "max_attempts": 1,
+    "models": {
+      "fast": "llama3.2:3b",
+      "smart": "qwen2.5:14b"
+    }
+  }
+]
